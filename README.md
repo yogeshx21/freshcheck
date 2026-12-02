@@ -1,4 +1,4 @@
-# FreshCheck: Catch Stale AI Answers Before They Mislead You
+ī# FreshCheck: Catch Stale AI Answers Before They Mislead You
 
 **Global AI Hackathon** | Tavily Track: Problem Statement 01, Stale-answer detector | Bifrost Priority Track: Problem Statement 04, A feature the open-source gateway is missing
 
@@ -14,13 +14,11 @@
 
 ## Team Visionaries (Dream . Innovate . Build)
 
-All three members contributed equally.
+.
 
 | Name | Role |
 |---|---|
 | Yogesh Mondhe | Team Leader |
-| Khushi Wanjari | Team Member |
-| Ayush Kakulte | Team Member |
 
 ## Problem statement
 
